@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="ResearchAI - AI-powered research assistant for discovering papers, analyzing research and generating insights."
+    >
+
+    <title>ResearchAI — AI Research Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         BACKGROUND EFFECTS
+    ====================================================== -->
+
+    <div class="background-grid"></div>
+
+    <div class="glow glow-purple"></div>
+    <div class="glow glow-blue"></div>
+    <div class="glow glow-cyan"></div>
+
+
+    <!-- =====================================================
+         NAVIGATION
+    ====================================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <a href="#" class="brand">
+
+                <div class="brand-icon">
+                    <svg viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8">
+
+                        <path d="M12 3v18"></path>
+                        <path d="M3 12h18"></path>
+                        <circle cx="12" cy="12" r="7"></circle>
+
+                    </svg>
+                </div>
+
+                <div class="brand-text">
+                    <span class="brand-name">ResearchAI</span>
+                    <span class="brand-version">INTELLIGENCE PLATFORM</span>
+                </div>
+
+            </a>
+
+
+            <nav class="nav-links">
+
+                <a href="#research">Research</a>
+                <a href="#papers">Papers</a>
+                <a href="#insights">Insights</a>
+                <a href="#about">About</a>
+
+            </nav>
+
+
+            <div class="nav-status">
+
+                <span class="status-dot"></span>
+
+                <span>AI SYSTEM ONLINE</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+
+                    <span class="eyebrow-line"></span>
+
+                    <span>AI-POWERED RESEARCH INTELLIGENCE</span>
+
+                    <span class="eyebrow-line"></span>
+
+                </div>
+
+
+                <h1 class="hero-title">
+
+                    Research
+                    <span>Smarter.</span>
+
+                    Discover
+                    <span>Faster.</span>
+
+                </h1>
+
+
+                <p class="hero-description">
+
+                    Search scientific literature, analyze research papers,
+                    discover connections and generate intelligent research
+                    insights with an AI-powered research assistant.
+
+                </p>
+
+
+                <!-- SEARCH -->
+
+                <div class="search-wrapper" id="research">
+
+                    <div class="search-icon">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2">
+
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <path d="m20 20-4-4"></path>
+
+                        </svg>
+
+                    </div>
+
+
+                    <input
+                        id="searchInput"
+                        type="text"
+                        placeholder="Enter a research topic..."
+                        autocomplete="off"
+                    >
+
+
+                    <button
+                        class="search-button"
+                        id="searchButton"
+                    >
+
+                        <span>Search Research</span>
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2">
+
+                            <path d="M5 12h14"></path>
+                            <path d="m13 6 6 6-6 6"></path>
+
+                        </svg>
+
+                    </button>
+
+                </div>
+
+
+                <!-- TOPIC TAGS -->
+
+                <div class="topic-suggestions">
+
+                    <span class="topic-label">Try:</span>
+
+                    <button class="topic-tag">
+                        Generative AI
+                    </button>
+
+                    <button class="topic-tag">
+                        Healthcare AI
+                    </button>
+
+                    <button class="topic-tag">
+                        Computer Vision
+                    </button>
+
+                    <button class="topic-tag">
+                        Cybersecurity
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             AI CORE
+        ================================================== -->
+
+        <section class="ai-section">
+
+            <div class="ai-core-container">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+
+                <div class="core-glow"></div>
+
+
+                <div class="ai-core">
+
+                    <div class="core-inner">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.5">
+
+                            <circle cx="12" cy="12" r="3"></circle>
+
+                            <circle
+                                cx="12"
+                                cy="12"
+                                r="8">
+                            </circle>
+
+                            <path d="M12 2v2"></path>
+                            <path d="M12 20v2"></path>
+                            <path d="M2 12h2"></path>
+                            <path d="M20 12h2"></path>
+
+                        </svg>
+
+                    </div>
+
+                </div>
+
+
+                <div class="floating-node node-one">
+                    <span></span>
+                </div>
+
+                <div class="floating-node node-two">
+                    <span></span>
+                </div>
+
+                <div class="floating-node node-three">
+                    <span></span>
+                </div>
+
+            </div>
+
+
+            <div class="ai-core-content">
+
+                <span class="section-kicker">
+                    RESEARCH INTELLIGENCE ENGINE
+                </span>
+
+                <h2>
+                    From thousands of papers
+                    <span>to meaningful insights.</span>
+                </h2>
+
+                <p>
+                    ResearchAI connects literature discovery,
+                    semantic analysis and AI reasoning into one
+                    intelligent research workflow.
+                </p>
+
+
+                <div class="feature-pills">
+
+                    <span>Semantic Search</span>
+                    <span>Paper Analysis</span>
+                    <span>Knowledge Graph</span>
+                    <span>AI Insights</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             STATS
+        ================================================== -->
+
+        <section class="stats-section">
+
+            <div class="stat-card">
+
+                <span class="stat-label">
+                    PAPERS ANALYZED
+                </span>
+
+                <strong>12.8K+</strong>
+
+                <span class="stat-description">
+                    Research documents
+                </span>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span class="stat-label">
+                    RESEARCH DOMAINS
+                </span>
+
+                <strong>42+</strong>
+
+                <span class="stat-description">
+                    Academic categories
+                </span>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span class="stat-label">
+                    AI RELEVANCE
+                </span>
+
+                <strong>94.7%</strong>
+
+                <span class="stat-description">
+                    Semantic matching
+                </span>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span class="stat-label">
+                    RESPONSE TIME
+                </span>
+
+                <strong>&lt;2s</strong>
+
+                <span class="stat-description">
+                    Average analysis
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             RECENT PAPERS
+        ================================================== -->
+
+        <section
+            class="research-section"
+            id="papers"
+        >
+
+            <div class="section-header">
+
+                <div>
+
+                    <span class="section-kicker">
+                        DISCOVERY
+                    </span>
+
+                    <h2 class="section-title">
+                        Recent Research Papers
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Explore relevant research discovered by the
+                        intelligence engine.
+                    </p>
+
+                </div>
+
+
+                <button
+                    class="explore-btn"
+                    id="exploreButton"
+                >
+
+                    <span>Explore Papers</span>
+
+                    <svg viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2">
+
+                        <path d="M5 12h14"></path>
+                        <path d="m13 6 6 6-6 6"></path>
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+
+
+            <div class="papers-container">
+
+                <!-- TABLE HEADER -->
+
+                <div class="papers-header">
+
+                    <span>Research Paper</span>
+                    <span>Domain</span>
+                    <span>Year</span>
+                    <span>Relevance</span>
+
+                </div>
+
+
+                <!-- PAPER 1 -->
+
+                <article class="paper-card">
+
+                    <div class="paper-info">
+
+                        <div class="paper-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8">
+
+                                <path
+                                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z">
+                                </path>
+
+                                <path d="M14 2v6h6"></path>
+
+                                <path d="M8 13h8"></path>
+                                <path d="M8 17h6"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div class="paper-content">
+
+                            <h3 class="paper-title">
+                                Large Language Models: A Survey
+                            </h3>
+
+                            <p class="paper-description">
+                                Transformer architectures and
+                                applications across modern AI systems.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div>
+
+                        <span class="paper-domain">
+                            Artificial Intelligence
+                        </span>
+
+                    </div>
+
+
+                    <span class="paper-year">
+                        2025
+                    </span>
+
+
+                    <span class="relevance-score">
+                        96%
+                    </span>
+
+                </article>
+
+
+
+                <!-- PAPER 2 -->
+
+                <article class="paper-card">
+
+                    <div class="paper-info">
+
+                        <div class="paper-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8">
+
+                                <path
+                                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z">
+                                </path>
+
+                                <path d="M14 2v6h6"></path>
+
+                                <path d="M8 13h8"></path>
+                                <path d="M8 17h6"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div class="paper-content">
+
+                            <h3 class="paper-title">
+                                Retrieval-Augmented Generation
+                            </h3>
+
+                            <p class="paper-description">
+                                Improving factuality and knowledge
+                                retrieval in language models.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div>
+
+                        <span class="paper-domain">
+                            Natural Language Processing
+                        </span>
+
+                    </div>
+
+
+                    <span class="paper-year">
+                        2025
+                    </span>
+
+
+                    <span class="relevance-score">
+                        93%
+                    </span>
+
+                </article>
+
+
+
+                <!-- PAPER 3 -->
+
+                <article class="paper-card">
+
+                    <div class="paper-info">
+
+                        <div class="paper-icon">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.8">
+
+                                <path
+                                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z">
+                                </path>
+
+                                <path d="M14 2v6h6"></path>
+
+                                <path d="M8 13h8"></path>
+                                <path d="M8 17h6"></path>
+
+                            </svg>
+
+                        </div>
+
+
+                        <div class="paper-content">
+
+                            <h3 class="paper-title">
+                                AI-Assisted Scientific Discovery
+                            </h3>
+
+                            <p class="paper-description">
+                                Machine learning methods for research
+                                automation and scientific discovery.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div>
+
+                        <span class="paper-domain">
+                            Research AI
+                        </span>
+
+                    </div>
+
+
+                    <span class="paper-year">
+                        2024
+                    </span>
+
+
+                    <span class="relevance-score">
+                        89%
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             INSIGHTS
+        ================================================== -->
+
+        <section
+            class="insights-section"
+            id="insights"
+        >
+
+            <div class="section-header">
+
+                <div>
+
+                    <span class="section-kicker">
+                        AI ANALYSIS
+                    </span>
+
+                    <h2 class="section-title">
+                        Research Intelligence
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Turn research data into structured knowledge.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="insights-grid">
+
+                <div class="insight-card">
+
+                    <div class="insight-number">
+                        01
+                    </div>
+
+                    <div class="insight-icon">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7">
+
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <path d="m20 20-4-4"></path>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>
+                        Semantic Discovery
+                    </h3>
+
+                    <p>
+                        Find relevant papers based on meaning,
+                        concepts and research context rather than
+                        simple keyword matching.
+                    </p>
+
+                </div>
+
+
+
+                <div class="insight-card">
+
+                    <div class="insight-number">
+                        02
+                    </div>
+
+                    <div class="insight-icon">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7">
+
+                            <path d="M4 19V5"></path>
+                            <path d="M4 19h16"></path>
+
+                            <path d="m7 15 4-5 3 3 5-7"></path>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>
+                        Research Trends
+                    </h3>
+
+                    <p>
+                        Identify emerging research directions,
+                        important topics and changes in scientific
+                        activity over time.
+                    </p>
+
+                </div>
+
+
+
+                <div class="insight-card">
+
+                    <div class="insight-number">
+                        03
+                    </div>
+
+                    <div class="insight-icon">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7">
+
+                            <circle cx="12" cy="5" r="2"></circle>
+                            <circle cx="5" cy="18" r="2"></circle>
+                            <circle cx="19" cy="18" r="2"></circle>
+
+                            <path d="M12 7v5"></path>
+                            <path d="M12 12 5 16"></path>
+                            <path d="m12 12 7 4"></path>
+
+                        </svg>
+
+                    </div>
+
+                    <h3>
+                        Knowledge Graph
+                    </h3>
+
+                    <p>
+                        Connect papers, concepts, authors and research
+                        domains into an interactive knowledge network.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             KNOWLEDGE GRAPH
+        ================================================== -->
+
+        <section class="graph-section">
+
+            <div class="graph-content">
+
+                <span class="section-kicker">
+                    KNOWLEDGE GRAPH
+                </span>
+
+                <h2>
+                    See how research
+                    <span>connects.</span>
+                </h2>
+
+                <p>
+                    ResearchAI maps relationships between papers,
+                    concepts and research domains to reveal hidden
+                    connections.
+                </p>
+
+            </div>
+
+
+            <div class="knowledge-graph">
+
+                <div class="graph-line line-one"></div>
+                <div class="graph-line line-two"></div>
+                <div class="graph-line line-three"></div>
+                <div class="graph-line line-four"></div>
+
+                <div class="graph-node graph-center">
+                    <span>AI</span>
+                </div>
+
+                <div class="graph-node graph-node-a">
+                    <span>NLP</span>
+                </div>
+
+                <div class="graph-node graph-node-b">
+                    <span>LLM</span>
+                </div>
+
+                <div class="graph-node graph-node-c">
+                    <span>RAG</span>
+                </div>
+
+                <div class="graph-node graph-node-d">
+                    <span>CV</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ABOUT
+        ================================================== -->
+
+        <section
+            class="about-section"
+            id="about"
+        >
+
+            <div class="about-card">
+
+                <div>
+
+                    <span class="section-kicker">
+                        ABOUT RESEARCHAI
+                    </span>
+
+                    <h2>
+                        Your intelligent
+                        research workspace.
+                    </h2>
+
+                    <p>
+                        ResearchAI is designed to simplify the
+                        research workflow by combining literature
+                        discovery, semantic search, document
+                        analysis, knowledge graphs and AI-powered
+                        insights in one platform.
+                    </p>
+
+                </div>
+
+
+                <div class="about-tech">
+
+                    <span>Python</span>
+                    <span>FastAPI</span>
+                    <span>LangChain</span>
+                    <span>FAISS</span>
+                    <span>RAG</span>
+                    <span>Machine Learning</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <span class="footer-logo">
+                    ResearchAI
+                </span>
+
+                <span>
+                    AI Research Intelligence Platform
+                </span>
+
+            </div>
+
+
+            <div class="footer-right">
+
+                <span>
+                    Built for intelligent research
+                </span>
+
+                <span class="footer-dot"></span>
+
+                <span>
+                    2026
+                </span>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
